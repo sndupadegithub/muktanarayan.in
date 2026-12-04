@@ -30,11 +30,11 @@ MuktaNarayan Solutions Private Limited is a software company based in Kolegaon, 
 
 The site is hosted on **Netlify** at `muktanarayan.com`. Deploys are done by uploading the site folder in Netlify (drag and drop). The site contains only these files:
 
-- `index.html`: the complete website (single page)
-- `assets/`: logo, favicons, social preview image, and office photo
-- `robots.txt` and `sitemap.xml`: search engine files
+- `site/index.html`: the complete website (single page)
+- `site/assets/`: logo, favicons, social preview image, and office photo
+- `site/robots.txt` and `site/sitemap.xml`: search engine files
 
-To update the site, edit `index.html`, then re-upload the folder to Netlify.
+To update the site, edit files in `site/`, then re-upload the `site` folder to Netlify.
 
 ---
 
